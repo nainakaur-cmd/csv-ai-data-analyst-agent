@@ -18,6 +18,15 @@ This project was built to learn the fundamentals of AI agents, tool calling, and
 - Conversation memory throughout the session
 
 ---
+## Dataset
+
+The original Chicago Crime dataset used during development is not included in this repository because of its size.
+
+You can use any CSV dataset by placing it in the project folder and running:
+
+```python
+ask("Load the CSV file your_dataset.csv")
+```
 
 ## 🛠️ Tech Stack
 
